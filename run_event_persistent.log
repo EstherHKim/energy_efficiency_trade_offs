@@ -1,0 +1,123 @@
+==> RAPL needs sudo. Authenticating once...
+==> Load sweep: petstore-event | poll=1000ms persistent=true
+==> loads: [10 25 50 100 200 400] u | 5 reps x 300s | output: /home/hki/petstore/Petstore_event/results_load_event_persistent
+    starting petstore-event  (poll=1000ms, persistent=true, work=50000) ...
+    server ready after ~6s
+==> Prewarm 180s under u400 (one-time, warms JIT before measuring)...
+
+==> === load: idle (u0) ===
+    [run 1/5]
+      idle baseline: 300s, no load
+    [run 2/5]
+      idle baseline: 300s, no load
+    [run 3/5]
+      idle baseline: 300s, no load
+    [run 4/5]
+      idle baseline: 300s, no load
+    [run 5/5]
+      idle baseline: 300s, no load
+
+==> === load: u10 (u10) ===
+    [run 1/5]
+      load: 10u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":298,"min_ms":5,"mean_ms":5.5,"p50_ms":5,"p95_ms":6,"p99_ms":10,"max_ms":10}
+    [run 2/5]
+      load: 10u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":300,"min_ms":5,"mean_ms":5.5,"p50_ms":5,"p95_ms":6,"p99_ms":8,"max_ms":10}
+    [run 3/5]
+      load: 10u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":302,"min_ms":5,"mean_ms":5.6,"p50_ms":5,"p95_ms":7,"p99_ms":10,"max_ms":11}
+    [run 4/5]
+      load: 10u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":304,"min_ms":5,"mean_ms":5.5,"p50_ms":5,"p95_ms":6,"p99_ms":9,"max_ms":10}
+    [run 5/5]
+      load: 10u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":300,"min_ms":5,"mean_ms":5.4,"p50_ms":5,"p95_ms":6,"p99_ms":6,"max_ms":10}
+
+==> === load: u25 (u25) ===
+    [run 1/5]
+      load: 25u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":766,"min_ms":4,"mean_ms":5.5,"p50_ms":5,"p95_ms":6,"p99_ms":9,"max_ms":10}
+    [run 2/5]
+      load: 25u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":750,"min_ms":4,"mean_ms":5.5,"p50_ms":5,"p95_ms":6,"p99_ms":9,"max_ms":12}
+    [run 3/5]
+      load: 25u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":744,"min_ms":5,"mean_ms":5.4,"p50_ms":5,"p95_ms":6,"p99_ms":10,"max_ms":11}
+    [run 4/5]
+      load: 25u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":750,"min_ms":5,"mean_ms":5.4,"p50_ms":5,"p95_ms":6,"p99_ms":10,"max_ms":13}
+    [run 5/5]
+      load: 25u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":738,"min_ms":5,"mean_ms":5.5,"p50_ms":5,"p95_ms":7,"p99_ms":9,"max_ms":11}
+
+==> === load: u50 (u50) ===
+    [run 1/5]
+      load: 50u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":1474,"min_ms":4,"mean_ms":5.5,"p50_ms":5,"p95_ms":7,"p99_ms":9,"max_ms":11}
+    [run 2/5]
+      load: 50u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":1503,"min_ms":4,"mean_ms":5.5,"p50_ms":5,"p95_ms":7,"p99_ms":10,"max_ms":12}
+    [run 3/5]
+      load: 50u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":1485,"min_ms":5,"mean_ms":5.5,"p50_ms":5,"p95_ms":7,"p99_ms":10,"max_ms":12}
+    [run 4/5]
+      load: 50u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":1518,"min_ms":4,"mean_ms":5.4,"p50_ms":5,"p95_ms":7,"p99_ms":10,"max_ms":14}
+    [run 5/5]
+      load: 50u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":1503,"min_ms":4,"mean_ms":5.5,"p50_ms":5,"p95_ms":7,"p99_ms":9,"max_ms":12}
+
+==> === load: u100 (u100) ===
+    [run 1/5]
+      load: 100u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":3033,"min_ms":4,"mean_ms":5.6,"p50_ms":5,"p95_ms":8,"p99_ms":10,"max_ms":16}
+    [run 2/5]
+      load: 100u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":2976,"min_ms":4,"mean_ms":5.6,"p50_ms":5,"p95_ms":8,"p99_ms":10,"max_ms":14}
+    [run 3/5]
+      load: 100u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":3003,"min_ms":4,"mean_ms":5.6,"p50_ms":5,"p95_ms":8,"p99_ms":10,"max_ms":139}
+    [run 4/5]
+      load: 100u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":3018,"min_ms":4,"mean_ms":5.5,"p50_ms":5,"p95_ms":8,"p99_ms":10,"max_ms":14}
+    [run 5/5]
+      load: 100u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":2982,"min_ms":4,"mean_ms":5.5,"p50_ms":5,"p95_ms":8,"p99_ms":10,"max_ms":13}
+
+==> === load: u200 (u200) ===
+    [run 1/5]
+      load: 200u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":6040,"min_ms":4,"mean_ms":5.8,"p50_ms":5,"p95_ms":9,"p99_ms":11,"max_ms":20}
+    [run 2/5]
+      load: 200u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":5981,"min_ms":8,"mean_ms":11.4,"p50_ms":10,"p95_ms":18,"p99_ms":21,"max_ms":35}
+    [run 3/5]
+      load: 200u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":5955,"min_ms":8,"mean_ms":11.4,"p50_ms":10,"p95_ms":18,"p99_ms":21,"max_ms":30}
+    [run 4/5]
+      load: 200u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":6043,"min_ms":8,"mean_ms":11.5,"p50_ms":10,"p95_ms":18,"p99_ms":21,"max_ms":32}
+    [run 5/5]
+      load: 200u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":5986,"min_ms":8,"mean_ms":11.4,"p50_ms":10,"p95_ms":18,"p99_ms":21,"max_ms":29}
+
+==> === load: u400 (u400) ===
+    [run 1/5]
+      load: 400u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":11983,"min_ms":8,"mean_ms":13.4,"p50_ms":13,"p95_ms":21,"p99_ms":24,"max_ms":42}
+    [run 2/5]
+      load: 400u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":11984,"min_ms":8,"mean_ms":13.4,"p50_ms":13,"p95_ms":21,"p99_ms":25,"max_ms":47}
+    [run 3/5]
+      load: 400u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":12026,"min_ms":4,"mean_ms":13.1,"p50_ms":13,"p95_ms":21,"p99_ms":24,"max_ms":201}
+    [run 4/5]
+      load: 400u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":11987,"min_ms":8,"mean_ms":13.4,"p50_ms":13,"p95_ms":21,"p99_ms":25,"max_ms":46}
+    [run 5/5]
+      load: 400u for 360s (warmup 60s + measure 300s) from basement200 -> 172.25.11.227
+      latency: {"n":12024,"min_ms":8,"mean_ms":13.4,"p50_ms":13,"p95_ms":21,"p99_ms":25,"max_ms":41}
+
+==> Sweep complete: /home/hki/petstore/Petstore_event/results_load_event_persistent
+    Analyse:  python3 summarize_slo.py /home/hki/petstore/Petstore_event/results_load_event_persistent

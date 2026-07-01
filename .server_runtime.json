@@ -1,0 +1,5 @@
+{"context":"petstore-event","profile":"standalone-full.xml",
+ "jms_persistent":"true",
+ "poll_interval_ms":"NA",
+ "work_iterations":50000,
+ "started":"2026-06-29T14:14:41+02:00","launch_pid":113807}

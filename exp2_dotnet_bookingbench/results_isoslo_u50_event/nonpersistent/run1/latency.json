@@ -1,0 +1,14 @@
+{
+  "mode": "Event",
+  "rate": 5,
+  "durationS": 180,
+  "requested": 1202,
+  "created": 1202,
+  "unavailable": 0,
+  "wallSeconds": 240.2,
+  "throughput": 5,
+  "p50_ms": 2.7,
+  "p95_ms": 2.9,
+  "max_ms": 5.3,
+  "confirmed": 1202
+}

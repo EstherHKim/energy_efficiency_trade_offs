@@ -1,0 +1,3 @@
+variant,users,n_runs,n_kept,n_dropped,pkg_mean_W,pkg_stdev_W,pkg_median_W,core_mean_W,dram_mean_W,dynamic_W,bookings,mJ_per_booking,p95_ms,max_ms
+nonpersistent,100,2,2,0,13.821,0.254,13.821,3.058,0.582,0.595,900,79.3,3,8.1
+persistent,100,2,2,0,13.826,0.285,13.826,3.063,0.582,0.6,901,79.9,3,8.1

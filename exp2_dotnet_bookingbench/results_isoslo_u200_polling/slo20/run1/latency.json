@@ -1,0 +1,14 @@
+{
+  "mode": "Polling",
+  "rate": 20,
+  "durationS": 180,
+  "requested": 4802,
+  "created": 4802,
+  "unavailable": 0,
+  "wallSeconds": 240.05,
+  "throughput": 20,
+  "p50_ms": 11.4,
+  "p95_ms": 20.8,
+  "max_ms": 22.4,
+  "confirmed": 4802
+}

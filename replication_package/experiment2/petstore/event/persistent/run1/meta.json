@@ -1,0 +1,15 @@
+{
+ "context": "petstore-event",
+ "setting": "persistent",
+ "run": 1,
+ "users": 100,
+ "poll_interval_ms": "NA",
+ "jms_setting": "persistent",
+ "window_start_ms": 1781526391609,
+ "warmup_s": 30,
+ "duration_s": 300,
+ "prewarm_s": 300,
+ "remote": "REDACTED",
+ "sut_ip": "REDACTED",
+ "timestamp": "2026-06-15T14:31:32+02:00"
+}

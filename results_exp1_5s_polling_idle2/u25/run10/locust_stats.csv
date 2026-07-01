@@ -1,0 +1,3 @@
+Type,Name,Request Count,Failure Count,Median Response Time,Average Response Time,Min Response Time,Max Response Time,Average Content Size,Requests/s,Failures/s,50%,66%,75%,80%,90%,95%,98%,99%,99.9%,99.99%,100%
+POST,POST /orders,374,0,2,2.4983387615999835,1.532629830762744,14.988323906436563,31.0,2.5151321075772493,0.0,2,2,2,2,2,8,12,13,15,15,15
+,Aggregated,374,0,2,2.4983387615999835,1.532629830762744,14.988323906436563,31.0,2.5151321075772493,0.0,2,2,2,2,2,8,12,13,15,15,15

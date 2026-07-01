@@ -1,0 +1,4 @@
+{"context":"bookingbench-polling","setting":"slo1000","run":3,"users":100,
+ "poll_interval_ms":"1000",
+ "window_start_ms":1782155475634,"warmup_s":60,"duration_s":180,
+ "remote":"hki@172.25.11.200","sut_ip":"172.25.11.227","timestamp":"2026-06-22T21:14:17+02:00"}

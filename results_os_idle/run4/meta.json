@@ -1,0 +1,4 @@
+{"context":"os-idle","setting":"os_idle","run":4,"users":0,
+ "app_deployed":false,
+ "window_start_ms":1781801363351,"warmup_s":0,"duration_s":300,"idle":true,
+ "timestamp":"2026-06-18T18:54:24+02:00"}

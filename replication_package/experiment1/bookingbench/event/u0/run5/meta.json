@@ -1,0 +1,18 @@
+{
+ "context": "bookingbench-event",
+ "variant": "event",
+ "mode": "Event",
+ "label": "u0",
+ "rate_bks": 0,
+ "poll_interval_ms": "5000",
+ "provider": "SqlServer",
+ "run": 5,
+ "warmup_s": 30,
+ "duration_s": 120,
+ "prewarm_s": 180,
+ "window_start_ms": 1782126571103,
+ "remote": "REDACTED",
+ "sut_ip": "REDACTED",
+ "seed_resources": 50,
+ "timestamp": "2026-06-22T13:12:02+02:00"
+}

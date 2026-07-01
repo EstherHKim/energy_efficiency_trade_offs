@@ -1,0 +1,18 @@
+{
+ "context": "bookingbench-polling",
+ "variant": "polling",
+ "mode": "Polling",
+ "label": "u1000",
+ "rate_bks": 100,
+ "poll_interval_ms": "5000",
+ "provider": "SqlServer",
+ "run": 11,
+ "warmup_s": 30,
+ "duration_s": 120,
+ "prewarm_s": 180,
+ "window_start_ms": 1782389759937,
+ "remote": "REDACTED",
+ "sut_ip": "REDACTED",
+ "seed_resources": 50,
+ "timestamp": "2026-06-25T14:18:36+02:00"
+}

@@ -1,0 +1,13 @@
+{
+ "context": "bookingbench-polling",
+ "setting": "slo500",
+ "run": 2,
+ "users": 50,
+ "poll_interval_ms": "500",
+ "window_start_ms": 1782145204764,
+ "warmup_s": 60,
+ "duration_s": 180,
+ "remote": "REDACTED",
+ "sut_ip": "REDACTED",
+ "timestamp": "2026-06-22T18:23:35+02:00"
+}

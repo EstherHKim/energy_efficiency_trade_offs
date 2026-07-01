@@ -1,0 +1,13 @@
+{
+ "context": "bookingbench-event",
+ "setting": "persistent",
+ "run": 1,
+ "users": 200,
+ "poll_interval_ms": "NA",
+ "window_start_ms": 1782174833183,
+ "warmup_s": 60,
+ "duration_s": 180,
+ "remote": "REDACTED",
+ "sut_ip": "REDACTED",
+ "timestamp": "2026-06-23T02:36:54+02:00"
+}

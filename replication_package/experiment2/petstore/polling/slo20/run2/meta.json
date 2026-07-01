@@ -1,0 +1,15 @@
+{
+ "context": "petstore-polling",
+ "setting": "slo20",
+ "run": 2,
+ "users": 100,
+ "poll_interval_ms": "20",
+ "jms_setting": "NA",
+ "window_start_ms": 1781524407297,
+ "warmup_s": 30,
+ "duration_s": 300,
+ "prewarm_s": 300,
+ "remote": "REDACTED",
+ "sut_ip": "REDACTED",
+ "timestamp": "2026-06-15T13:58:28+02:00"
+}

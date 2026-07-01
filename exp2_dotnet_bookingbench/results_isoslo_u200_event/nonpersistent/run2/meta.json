@@ -1,0 +1,4 @@
+{"context":"bookingbench-event","setting":"nonpersistent","run":2,"users":200,
+ "poll_interval_ms":"NA",
+ "window_start_ms":1782176524057,"warmup_s":60,"duration_s":180,
+ "remote":"hki@172.25.11.200","sut_ip":"172.25.11.227","timestamp":"2026-06-23T03:05:34+02:00"}
