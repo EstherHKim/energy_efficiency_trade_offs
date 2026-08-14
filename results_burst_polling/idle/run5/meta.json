@@ -1,0 +1,5 @@
+{"context":"petstore-polling","setting":"idle","pattern":"idle","factor":0,"run":5,
+ "mean_rate":0,"burst_period_s":60,"pool_users":0,
+ "poll_interval_ms":"1000","jms_persistent":"NA",
+ "window_start_ms":1782252225787,"warmup_s":0,"duration_s":360,"prewarm_s":180,"idle":true,
+ "remote":"none","sut_ip":"172.25.11.227","timestamp":"2026-06-24T00:09:46+02:00"}

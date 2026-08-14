@@ -1,0 +1,6 @@
+setting,pattern,reps,pkg_mean_W,pkg_stdev_W,dynamic_W,fulfilled_rps,mJ_per_order,p95_ms,p99_ms,failures
+idle,idle,5,14.09,0.027,0.0,0.0,,,,0
+burst10,burst10,5,14.147,0.014,0.057,10.1,5.6,955,995,0
+burst4,burst4,5,14.164,0.01,0.073,10.12,7.3,950,993,0
+diurnal,diurnal,5,14.159,0.016,0.069,10.04,6.9,950,991,0
+steady,steady,5,14.241,0.089,0.151,10.18,14.8,954,991,0

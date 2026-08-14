@@ -1,0 +1,5 @@
+{"context":"petstore-event","setting":"burst10","pattern":"bursty","factor":10,"run":4,
+ "mean_rate":10,"burst_period_s":60,"diurnal_amp":0.8,"pool_users":120,
+ "poll_interval_ms":"NA","jms_persistent":"NA",
+ "window_start_ms":1782292166851,"warmup_s":60,"duration_s":360,"prewarm_s":180,
+ "remote":"basement200","sut_ip":"172.25.11.227","timestamp":"2026-06-24T11:15:28+02:00"}

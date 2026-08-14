@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# WildFly runtime logs — not needed for replication, exceed GitHub 100MB limit
+server.log
+*.log
